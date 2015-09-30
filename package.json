@@ -5,7 +5,7 @@
   "description": "AngularJS client using Ionic Framework and based on the json-rest-api plugin: https://wordpress.org/plugins/json-rest-api/ with CORS enabled.",
   "main": "index.js",
   "scripts": {
-    "build": "bash ./release.sh",
+    "build": "node init && bash ./release.sh",
     "installWPHC": "bash ./install.sh",
     "installCordova": "bash ./install_cordova.sh",
     "devserver": "webpack-dev-server --port 8080 --json --progress",
@@ -94,6 +94,6 @@
     "moment": "^2.9.0",
     "ng-cordova": "^0.1.20-alpha",
     "v-accordion": "~1.3.1",
-    "wp-api-angularjs": "^2.0.0-alpha2"
+    "wp-api-angularjs": "^2.0.0-alpha3"
   }
 }
