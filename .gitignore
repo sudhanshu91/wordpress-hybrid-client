@@ -45,3 +45,4 @@ config.xml
 # v1 compatibility
 config.scss
 config.json
+config.bat
